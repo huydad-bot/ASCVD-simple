@@ -210,6 +210,26 @@ details.fold>.fold-body .hint{margin:0!important;font-size:11.5px;color:#73726c}
   </div>
   <div class="hint" data-fold="키·몸무게·혈압 안내" style="margin-top:-4px;margin-bottom:10px">수축기 혈압은 최근 병원·검진 측정값 기준(mmHg)입니다. 키·몸무게(BMI)는 선택 입력으로, 심부전 위험도 계산에만 반영되며(비워두면 심부전 위험도만 표시되지 않음), 동맥경화성 심혈관질환(ASCVD)·전체 심혈관질환 위험도 및 스타틴 권고 등급에는 영향을 주지 않습니다(AHA PREVENT 모델 설계).</div>
 
+  <div class="row4">
+    <div class="field">
+      <label class="fl"><span class="mh">총콜레스테롤</span><span class="ms">TC</span></label>
+      <input type="number" id="tc" placeholder="">
+    </div>
+    <div class="field">
+      <label class="fl"><span class="mh">고밀도콜레스테롤</span><span class="ms">HDL</span></label>
+      <input type="number" id="hdl" placeholder="">
+    </div>
+    <div class="field">
+      <label class="fl opt"><span class="mh">저밀도콜레스테롤</span><span class="ms">LDL</span></label>
+      <input type="number" id="ldl" placeholder="">
+    </div>
+    <div class="field">
+      <label class="fl opt"><span class="mh">중성지방</span><span class="ms">TG</span></label>
+      <input type="number" id="tg" placeholder="">
+    </div>
+  </div>
+  <div class="hint" data-fold="단위·LDL 추정" style="margin:-6px 0 10px">* 입력값 단위 (mg/dL) · 저밀도콜레스테롤을 모르면 중성지방 400 미만일 때 계산식(Friedewald)으로 추정합니다 · 고지혈증 약을 복용 중이면 위 칸에는 <b>지금(복용 중) 수치</b>를 넣으세요</div>
+
   <div class="row4 rowBtn">
     <div class="field">
       <label class="fl">혈압약<span class="mh"> 복용</span></label>
@@ -240,27 +260,7 @@ details.fold>.fold-body .hint{margin:0!important;font-size:11.5px;color:#73726c}
       </div>
     </div>
   </div>
-  <div class="hint" data-fold="흡연·약 복용 기준" style="margin:-6px 0 10px">흡연은 PREVENT 기준으로 지난 30일 이내 흡연 여부(간헐적 흡연 포함)입니다. 고지혈증 약을 복용 중이면 ‘예’를 선택하고, 콜레스테롤 칸에는 지금(복용 중) 수치를 넣으세요. 약 먹기 전 수치를 알면 콜레스테롤 칸 아래에서 함께 입력할 수 있습니다.</div>
-
-  <div class="row4">
-    <div class="field">
-      <label class="fl"><span class="mh">총콜레스테롤</span><span class="ms">TC</span></label>
-      <input type="number" id="tc" placeholder="">
-    </div>
-    <div class="field">
-      <label class="fl"><span class="mh">고밀도콜레스테롤</span><span class="ms">HDL</span></label>
-      <input type="number" id="hdl" placeholder="">
-    </div>
-    <div class="field">
-      <label class="fl opt"><span class="mh">저밀도콜레스테롤</span><span class="ms">LDL</span></label>
-      <input type="number" id="ldl" placeholder="">
-    </div>
-    <div class="field">
-      <label class="fl opt"><span class="mh">중성지방</span><span class="ms">TG</span></label>
-      <input type="number" id="tg" placeholder="">
-    </div>
-  </div>
-  <div class="hint" data-fold="단위·LDL 추정" style="margin:-6px 0 10px">* 입력값 단위 (mg/dL) · 저밀도콜레스테롤을 모르면 중성지방 400 미만일 때 계산식(Friedewald)으로 추정합니다 · 고지혈증 약을 복용 중이면 위 칸에는 <b>지금(복용 중) 수치</b>를 넣으세요</div>
+  <div class="hint" data-fold="흡연·약 복용 기준" style="margin:-6px 0 10px">흡연은 PREVENT 기준으로 지난 30일 이내 흡연 여부(간헐적 흡연 포함)입니다. 고지혈증 약을 복용 중이면 ‘예’를 선택하세요(위 콜레스테롤 칸에는 지금, 즉 복용 중 수치를 넣습니다). 약 먹기 전 수치를 알면 바로 아래에서 함께 입력할 수 있습니다.</div>
   <div id="preBox" class="subpanel" style="display:none;margin:0 0 12px">
     <div style="font-size:12px;font-weight:700;color:#185fa5;margin-bottom:6px">고지혈증 약 복용 중</div>
     <div class="field-inline">
