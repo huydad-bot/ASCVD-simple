@@ -175,7 +175,7 @@ details.fold>.fold-body .hint{margin:0!important;font-size:11.5px;color:#73726c}
 
 <div class="hero">
   <h1><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"></path></svg>내 심혈관 위험도, 혈관나이 알아보기</h1>
-  <p>미국심장학회/미국심장협회(ACC/AHA) 2023 PREVENT 공식과 2026 콜레스테롤 치료 가이드라인을 바탕으로, 향후 10년 내 심장병·뇌졸중이 생길 가능성을 계산해 드립니다. 결과는 참고용이며, 실제 치료 결정은 반드시 담당 의사와 상의하세요. (* 고지혈증 약을 복용 중이면 ‘고지혈증 약 복용’에서 ‘예’를 선택하고, 약 먹기 전 수치를 알면 함께 입력하세요.)</p>
+  <p>미국심장학회/미국심장협회(ACC/AHA) 2023 PREVENT 공식과 2026 콜레스테롤 치료 가이드라인을 바탕으로, 향후 10년 내 심장병·뇌졸중이 생길 가능성을 계산해 드립니다. 결과는 참고용이며, 실제 치료 결정은 반드시 담당 의사와 상의하세요. (* 콜레스테롤은 가장 최근 검사 수치를 넣으세요. 고지혈증 약을 복용 중이면 ‘고지혈증 약 복용’에서 ‘예’를 선택하고, 약 먹기 전 수치를 알면 함께 입력하세요.)</p>
 </div>
 
 <!-- SECTION 1: 입력 -->
@@ -228,7 +228,7 @@ details.fold>.fold-body .hint{margin:0!important;font-size:11.5px;color:#73726c}
       <input type="number" id="tg" placeholder="">
     </div>
   </div>
-  <div class="hint" data-fold="단위·LDL 추정" style="margin:-6px 0 10px">* 입력값 단위 (mg/dL) · 저밀도콜레스테롤을 모르면 중성지방 400 미만일 때 계산식(Friedewald)으로 추정합니다 · 고지혈증 약을 복용 중이면 위 칸에는 <b>지금(복용 중) 수치</b>를 넣으세요</div>
+  <div class="hint" data-fold="단위·LDL 추정" style="margin:-6px 0 10px">단위는 mg/dL입니다. 가장 최근 검사 수치를 넣으세요(약을 먹고 있다면 약을 먹는 중의 수치). 저밀도콜레스테롤을 모르면 중성지방이 400 미만일 때 계산식(Friedewald)으로 추정합니다.</div>
 
   <div class="row4 rowBtn">
     <div class="field">
@@ -260,7 +260,7 @@ details.fold>.fold-body .hint{margin:0!important;font-size:11.5px;color:#73726c}
       </div>
     </div>
   </div>
-  <div class="hint" data-fold="흡연·약 복용 기준" style="margin:-6px 0 10px">흡연은 PREVENT 기준으로 지난 30일 이내 흡연 여부(간헐적 흡연 포함)입니다. 고지혈증 약을 복용 중이면 ‘예’를 선택하세요(위 콜레스테롤 칸에는 지금, 즉 복용 중 수치를 넣습니다). 약 먹기 전 수치를 알면 바로 아래에서 함께 입력할 수 있습니다.</div>
+  <div class="hint" data-fold="흡연·약 복용 기준" style="margin:-6px 0 10px">흡연은 PREVENT 기준으로 지난 30일 이내 흡연 여부(간헐적 흡연 포함)입니다. 고지혈증 약(스타틴 등)을 현재 복용 중이면 ‘예’를 선택하세요. 약 먹기 전 수치를 알면 바로 아래에서 입력할 수 있습니다.</div>
   <div id="preBox" class="subpanel" style="display:none;margin:0 0 12px">
     <div style="font-size:12px;font-weight:700;color:#185fa5;margin-bottom:6px">고지혈증 약 복용 중</div>
     <div class="field-inline">
@@ -276,7 +276,7 @@ details.fold>.fold-body .hint{margin:0!important;font-size:11.5px;color:#73726c}
         <div class="field"><label class="fl">복용 전 <span class="mh">고밀도콜레스테롤</span><span class="ms">HDL</span></label><input type="number" id="preHdl"></div>
         <div class="field"><label class="fl">복용 전 <span class="mh">저밀도콜레스테롤</span><span class="ms">LDL</span></label><input type="number" id="preLdl"></div>
       </div>
-      <div class="hint" data-fold="복용 전 수치 안내" style="margin-top:2px">처음 약을 시작하기 전 검사 결과지의 수치(mg/dL). 위험도와 LDL 목표는 이 수치로 정하고, 지금 수치로는 목표 도달 여부를 확인합니다.</div>
+      <div class="hint" data-fold="복용 전 수치 안내" style="margin-top:2px">처음 약을 시작하기 전 검사 결과지의 수치(mg/dL)입니다. 복용 전 수치를 넣으면 약을 먹기 전의 원래 위험도(치료 전 위험도)를 계산하고, 위험 단계와 LDL 목표도 이것으로 정합니다(목표 도달 여부는 지금 수치로 확인). 모르면 지금 수치와 복용 사실로 치료 중 위험도를 계산하는데, 약 효과가 반영되어 원래보다 낮게 나옵니다.</div>
     </div>
     <div id="preUnknownNote" class="hint" style="margin-top:6px">지금 수치와 ‘복용 중’을 함께 반영해 치료 중 위험도를 계산합니다(AHA 계산기 방식). 원래(복용 전) 위험도는 이보다 높습니다.</div>
   </div>
